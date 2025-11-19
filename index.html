@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorry Card - Vanshitha ji</title>
+
+    <style>
+        :root{
+            --card-bg: rgba(255,255,255,0.92);
+            --accent: #d62828;
+            --soft: #ffdde1;
+        }
+        *{box-sizing:border-box}
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+            background: linear-gradient(135deg, var(--soft), #ee9ca7);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 460px;
+            background: var(--card-bg);
+            border-radius: 18px;
+            padding: 26px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+            backdrop-filter: blur(6px);
+            transform-origin: center;
+            animation: pop 600ms ease both;
+        }
+
+        @keyframes pop{
+            from{opacity:0; transform: translateY(14px) scale(.98)}
+            to{opacity:1; transform: translateY(0) scale(1)}
+        }
+
+        .header{
+            text-align:center;
+            margin-bottom: 12px;
+        }
+
+        .name{
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 0.2px;
+        }
+
+        .sub{
+            font-size: 13px;
+            color: #6b6b6b;
+            margin-top: 6px;
+        }
+
+        .message{
+            margin-top: 14px;
+            font-size: 16px;
+            color: #222;
+            line-height: 1.6;
+            text-align: center;
+            padding: 0 6px;
+        }
+
+        .heart{
+            margin: 16px auto 6px;
+            width: 64px;
+            height: 64px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: linear-gradient(180deg,#ff6b6b,#ff2e63);
+            box-shadow: 0 8px 18px rgba(255,46,99,0.28);
+            font-size: 30px;
+            color: white;
+            animation: beat 1.3s infinite;
+        }
+        @keyframes beat{
+            0%{transform: scale(1)}
+            50%{transform: scale(1.14)}
+            100%{transform: scale(1)}
+        }
+
+        .spotify-wrap{
+            margin-top: 14px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        /* responsive tweaks */
+        @media (max-width:420px){
+            .name{font-size:24px}
+            .message{font-size:15px}
+            .card{padding:18px}
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" role="region" aria-label="Sorry card for Vanshitha ji">
+        <div class="header">
+            <div class="name">🌸 Sorry, Vanshitha ji</div>
+            <div class="sub">Thoda dil se — ek choti si guzarish</div>
+        </div>
+
+        <div class="message">
+            Really sorry Vanshitha ji…<br><br>
+            aapko hurt krne ka zara bhi intension nhi tha…<br>
+            meri hi aadat glt hai… <strong>bolne se pehle sochta nhi</strong>.<br><br>
+            Ek last time maaf krdo please…<br>
+            I genuinely didn’t mean to upset you.
+        </div>
+
+        <div class="heart">❤</div>
+
+        <div class="spotify-wrap">
+            <!-- Change the src to any Spotify track URI you want -->
+           <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/2QNU1aSZwHbdlVGK6IrX8V?utm_source=generator" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+
+    </div>
+
+</body>
+</html>
